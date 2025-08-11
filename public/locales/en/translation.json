@@ -1,0 +1,691 @@
+{
+  "header": {
+    "app_name": "Deutsch Facile",
+    "home": "Home",
+    "courses": "Courses",
+    "tests": "Tests",
+    "contact": "Contact",
+    "open_menu": "Open menu",
+    "my_account": "My Account",
+    "logout": "Logout",
+    "login": "Login",
+    "signup": "Sign Up",
+    "user_fallback": "User"
+  },
+  "footer": {
+    "app_name": "Deutsch Facile",
+    "address": "123 Learning Street, 75001 Paris, France",
+    "all_rights_reserved": "All rights reserved.",
+    "legal_mentions": "Legal Mentions",
+    "download_app": "Download App"
+  },
+  "index": {
+    "hero_title": "Master German, Easily.",
+    "hero_subtitle": "Your personalized journey to learn German, from beginner to advanced, with interactive courses and practical tests.",
+    "view_courses": "View Courses",
+    "start_adventure": "Start the Adventure",
+    "carousel_slide1_title": "Learn at Your Own Pace",
+    "carousel_slide1_description": "Interactive lessons adapted to all levels, designed for smooth and effective progression.",
+    "carousel_slide2_title": "Assess Your Knowledge",
+    "carousel_slide2_description": "Comprehensive tests for each level and category, with detailed corrections to help you improve.",
+    "carousel_slide3_title": "Track Your Progress",
+    "carousel_slide3_description": "An intuitive dashboard to visualize your achievements, strengths, and areas for improvement.",
+    "features_title": "Why Choose Deutsch Facile?",
+    "features_subtitle": "We provide you with the necessary tools for successful and motivating German learning.",
+    "feature1_title": "Structured Courses",
+    "feature1_description": "Clear and progressive lessons, covering grammar, vocabulary, speaking, and writing.",
+    "feature2_title": "Interactive Tests",
+    "feature2_description": "Assess your skills with quizzes and exams compliant with the CEFR.",
+    "feature3_title": "Progress Tracking",
+    "feature3_description": "Visualize your progress and identify your weaknesses for targeted learning.",
+    "feature4_title": "Offline Access",
+    "feature4_description": "Download your lessons and learn anywhere, even without an internet connection.",
+    "cta_title": "Ready to Start Your Learning?",
+    "cta_subtitle": "Join thousands of learners and master German today.",
+    "cta_button_courses": "Explore Courses",
+    "cta_button_signup": "Sign Up for Free"
+  },
+  "courses": {
+    "title": "Our German Courses",
+    "subtitle": "Explore our catalog of interactive courses, adapted to all CEFR levels.",
+    "level_filter": "Level",
+    "category_filter": "Category",
+    "all_levels": "All Levels",
+    "all_categories": "All Categories",
+    "reset_filters": "Reset Filters",
+    "free_access": "Free Access",
+    "registration_required": "Registration Required",
+    "duration_unit": "min",
+    "no_courses_found": "No courses found for the selected filters."
+  },
+  "courses_data": {
+    "a1_salutations": {
+      "title": "A1 - Greetings and Introductions",
+      "description": "Learn the basics to greet and introduce yourself in German."
+    },
+    "a1_present_indicatif": {
+      "title": "A1 - The Present Indicative",
+      "description": "Master the conjugation of regular verbs in the present tense."
+    },
+    "a2_conversations": {
+      "title": "A2 - Daily Conversations",
+      "description": "Develop your fluency in communicating in common situations."
+    },
+    "a2_dialogues": {
+      "title": "A2 - Understanding Simple Dialogues",
+      "description": "Improve your listening skills with everyday dialogues."
+    },
+    "b1_subjonctif": {
+      "title": "B1 - The Subjunctive I and II",
+      "description": "Understand and use subjunctive forms to express wishes or hypotheses."
+    },
+    "b1_email_formel": {
+      "title": "B1 - Writing a Formal Email",
+      "description": "Learn the conventions for writing professional emails in German."
+    },
+    "b2_article_presse": {
+      "title": "B2 - Analysis of Press Articles",
+      "description": "Develop your comprehension of complex texts and critical thinking."
+    },
+    "b2_debat": {
+      "title": "B2 - Participating in a Debate",
+      "description": "Acquire the skills to express and defend your opinion in German."
+    },
+    "c1_dissertation": {
+      "title": "C1 - Academic Dissertation",
+      "description": "Master the structure and style of academic writing in German."
+    },
+    "c1_nuances": {
+      "title": "C1 - Nuances of Advanced Vocabulary",
+      "description": "Enrich your lexicon with idiomatic expressions and precise synonyms."
+    },
+    "a1_restaurant": {
+      "title": "A1 - At the Restaurant",
+      "description": "Order and interact in a German restaurant."
+    },
+    "a2_perfekt": {
+      "title": "A2 - The Present Perfect (Perfekt)",
+      "description": "Learn to form and use the present perfect to narrate events."
+    },
+    "b1_reportage_tv": {
+      "title": "B1 - Understanding a TV Report",
+      "description": "Develop your listening comprehension with news reports."
+    },
+    "b2_affaires": {
+      "title": "B2 - Business Vocabulary",
+      "description": "Acquire essential vocabulary for the professional world."
+    },
+    "c1_presentation": {
+      "title": "C1 - Giving an Oral Presentation",
+      "description": "Prepare and deliver complex presentations with ease."
+    },
+    "c2_litterature": {
+      "title": "C2 - Introduction to German Literature",
+      "description": "Explore literary works and analyze classic texts."
+    }
+  },
+  "course_detail": {
+    "back_to_catalog": "Back to Catalog",
+    "demo_info": "This is a demo page. The actual course content would be displayed here.",
+    "resume_course": "Resume Course",
+    "start_course": "Start Course"
+  },
+  "lesson": {
+    "back_to_detail": "Back to Course Details",
+    "video_unsupported": "Your browser does not support the video tag.",
+    "mark_as_complete": "Mark as Complete",
+    "download_video": "Download Video",
+    "downloading_video": "Downloading...",
+    "video_downloaded": "Video Downloaded",
+    "download_login_info": "Log in to download videos.",
+    "next_course_title": "Next Course",
+    "congratulations_title": "Congratulations!",
+    "go_to_next_course": "Go to Next Course",
+    "section_completed": "You have completed this course section!",
+    "access_restricted_title": "Access Restricted",
+    "access_restricted_description": "This course is not free. Please sign up or log in to access it.",
+    "signup_button": "Sign Up",
+    "loading_course": "Loading course...",
+    "loading_course_info": "Please wait while we prepare your lesson."
+  },
+  "tests": {
+    "title": "Our Assessment Tests",
+    "subtitle": "Assess your German level with our comprehensive tests and receive detailed corrections.",
+    "by_level_card_title": "Tests by Level",
+    "by_level_card_desc": "Tests adapted to each CEFR level (A1 to C2).",
+    "detailed_correction_card_title": "Detailed Correction",
+    "detailed_correction_card_desc": "Get clear explanations for each answer, correct or incorrect.",
+    "progress_tracking_card_title": "Progress Tracking",
+    "progress_tracking_card_desc": "Visualize your results and progress over time.",
+    "level_filter": "Level",
+    "category_filter": "Category",
+    "all_levels": "All Levels",
+    "all_categories": "All Categories",
+    "reset_filters": "Reset Filters",
+    "available_tests_title": "Available Tests",
+    "duration_unit": "min",
+    "start_test_button": "Start Test",
+    "login_to_start": "Log in to start",
+    "no_tests_found": "No tests found for the selected filters.",
+    "ready_to_start_title": "Ready to Assess Your German?",
+    "access_info": "Sign up for free to access all our tests and track your progress.",
+    "signup_for_tests": "Sign Up for Tests"
+  },
+  "tests_data": {
+    "a1_grammaire_1": {
+      "name": "A1 - Basic Grammar 1",
+      "description": "Test your knowledge of basic German grammar.",
+      "q1": {
+        "question": "What is the plural of 'Buch' (book)?",
+        "option1": "Bücher",
+        "option2": "Buchen",
+        "option3": "Buchs",
+        "correct": "Bücher",
+        "explanation": "The plural of 'Buch' is 'Bücher'. It's a neutral noun that takes an Umlaut and the -er ending in the plural."
+      },
+      "q2": {
+        "question": "Conjugate 'sein' (to be) in the 1st person singular (I).",
+        "option1": "bin",
+        "option2": "bist",
+        "option3": "ist",
+        "correct": "bin",
+        "explanation": "The conjugation of 'sein' in the 1st person singular is 'ich bin'."
+      },
+      "q3": {
+        "question": "Which indefinite article would you use for 'Tisch' (table)?",
+        "option1": "ein",
+        "option2": "eine",
+        "option3": "einen",
+        "correct": "ein",
+        "explanation": "'Tisch' is masculine, so the indefinite article in the nominative case is 'ein'."
+      },
+      "q4": {
+        "question": "Translate: 'I speak German.'",
+        "correct": "Ich spreche Deutsch.",
+        "explanation": "The correct sentence is 'Ich spreche Deutsch.'."
+      },
+      "q5": {
+        "question": "Select the correct personal pronouns for 'he', 'she', 'we'.",
+        "option1": "er",
+        "option2": "sie",
+        "option3": "es",
+        "option4": "wir",
+        "option5": "ihr",
+        "correct1": "er",
+        "correct2": "sie",
+        "correct3": "wir",
+        "explanation": "The correct personal pronouns are 'er' (he), 'sie' (she), and 'wir' (we)."
+      }
+    },
+    "a1_vocabulaire_1": {
+      "name": "A1 - Daily Vocabulary 1",
+      "description": "Test your basic vocabulary for everyday life.",
+      "q1": {
+        "question": "What is the German word for 'good morning'?",
+        "option1": "Guten Morgen",
+        "option2": "Guten Tag",
+        "option3": "Gute Nacht",
+        "correct": "Guten Morgen",
+        "explanation": "'Guten Morgen' is used to greet in the morning."
+      },
+      "q2": {
+        "question": "Translate: 'Thank you very much.'",
+        "correct": "Vielen Dank.",
+        "explanation": "The correct translation is 'Vielen Dank.'."
+      }
+    },
+    "a2_vocabulaire_1": {
+      "name": "A2 - Advanced Vocabulary 1",
+      "description": "Test your vocabulary on more complex topics.",
+      "q1": {
+        "question": "What is the German word for 'train station'?",
+        "option1": "Bahnhof",
+        "option2": "Flughafen",
+        "option3": "Bushaltestelle",
+        "correct": "Bahnhof",
+        "explanation": "'Bahnhof' means train station."
+      },
+      "q2": {
+        "question": "Translate: 'I would like to order a coffee.'",
+        "correct": "Ich möchte einen Kaffee bestellen.",
+        "explanation": "The correct sentence is 'Ich möchte einen Kaffee bestellen.'."
+      },
+      "q3": {
+        "question": "Select the words related to travel.",
+        "option1": "Reise",
+        "option2": "Flugzeug",
+        "option3": "Buch",
+        "option4": "Zug",
+        "option5": "Tisch",
+        "correct1": "Reise",
+        "correct2": "Flugzeug",
+        "correct3": "Zug",
+        "explanation": "The words related to travel are 'Reise' (journey), 'Flugzeug' (airplane), and 'Zug' (train)."
+      }
+    },
+    "a2_grammaire_1": {
+      "name": "A2 - Intermediate Grammar 1",
+      "description": "Test your knowledge of A2 level grammatical concepts.",
+      "q1": {
+        "question": "What is the grammatical case used after the preposition 'mit' (with)?",
+        "option1": "Dative",
+        "option2": "Accusative",
+        "option3": "Nominative",
+        "correct": "Dative",
+        "explanation": "The preposition 'mit' is always followed by the dative case."
+      },
+      "q2": {
+        "question": "Translate: 'She goes to the cinema.'",
+        "correct": "Sie geht ins Kino.",
+        "explanation": "The correct sentence is 'Sie geht ins Kino.' ('ins' is a contraction of 'in das')."
+      }
+    },
+    "b1_general_1": {
+      "name": "B1 - General Test 1",
+      "description": "A general test to assess your B1 level in grammar, vocabulary, and comprehension.",
+      "q1": {
+        "question": "What is the German word for 'sustainable development'?",
+        "option1": "Nachhaltigkeit",
+        "option2": "Umweltschutz",
+        "option3": "Wirtschaftswachstum",
+        "correct": "Nachhaltigkeit",
+        "explanation": "'Nachhaltigkeit' means sustainable development."
+      },
+      "q2": {
+        "question": "Translate: 'I agree with you.'",
+        "correct": "Ich bin Ihrer Meinung.",
+        "explanation": "The correct sentence is 'Ich bin Ihrer Meinung.' or 'Ich stimme Ihnen zu.'."
+      },
+      "q3": {
+        "question": "Select the verbs that can be used with 'haben' to form the present perfect.",
+        "option1": "gehen",
+        "option2": "schlafen",
+        "option3": "essen",
+        "option4": "fahren",
+        "option5": "bleiben",
+        "correct1": "schlafen",
+        "correct2": "essen",
+        "explanation": "'Schlafen' (to sleep) and 'essen' (to eat) form the present perfect with 'haben'. Verbs of movement or change of state like 'gehen', 'fahren', 'bleiben' use 'sein'."
+      }
+    },
+    "b2_grammaire_1": {
+      "name": "B2 - Advanced Grammar 1",
+      "description": "Test your mastery of complex grammatical structures at B2 level.",
+      "q1": {
+        "question": "What is the correct form of the subjunctive II for 'würde' (conditional) in the 3rd person singular?",
+        "option1": "würde",
+        "option2": "würdest",
+        "option3": "würden",
+        "correct": "würde",
+        "explanation": "The correct form is 'er/sie/es würde'."
+      },
+      "q2": {
+        "question": "Translate: 'Despite the rain, we went for a walk.'",
+        "correct": "Trotz des Regens sind wir spazieren gegangen.",
+        "explanation": "The preposition 'trotz' is followed by the genitive case. 'Spazieren gehen' is a common expression."
+      }
+    },
+    "c1_vocabulaire_1": {
+      "name": "C1 - Specialized Vocabulary 1",
+      "description": "Test your knowledge of specialized and abstract vocabulary at C1 level.",
+      "q1": {
+        "question": "What is the German word for 'globalization'?",
+        "option1": "Globalisierung",
+        "option2": "Internationalisierung",
+        "option3": "Weltwirtschaft",
+        "correct": "Globalisierung",
+        "explanation": "'Globalisierung' is the correct term for globalization."
+      },
+      "q2": {
+        "question": "Translate: 'It is imperative to take action.'",
+        "correct": "Es ist unerlässlich, Maßnahmen zu ergreifen.",
+        "explanation": "The correct sentence is 'Es ist unerlässlich, Maßnahmen zu ergreifen.'."
+      }
+    },
+    "c2_general_1": {
+      "name": "C2 - General Test 1",
+      "description": "A comprehensive test to assess your C2 level, including aspects of grammar, vocabulary, and written expression.",
+      "q1": {
+        "question": "What is the German word for 'sovereignty'?",
+        "option1": "Souveränität",
+        "option2": "Herrschaft",
+        "option3": "Autonomie",
+        "correct": "Souveränität",
+        "explanation": "'Souveränität' is the most precise term for sovereignty."
+      },
+      "q2": {
+        "question": "Translate: 'The complexity of the situation requires in-depth analysis.'",
+        "correct": "Die Komplexität der Situation erfordert eine eingehende Analyse.",
+        "explanation": "The correct sentence is 'Die Komplexität der Situation erfordert eine eingehende Analyse.'."
+      },
+      "q3": {
+        "question": "Select the idiomatic expressions meaning 'to be angry'.",
+        "option1": "aus der Haut fahren",
+        "option2": "ein Auge zudrücken",
+        "option3": "die Nase voll haben",
+        "option4": "ins Gras beißen",
+        "option5": "jemandem auf den Wecker gehen",
+        "correct1": "aus der Haut fahren",
+        "correct2": "die Nase voll haben",
+        "explanation": "'Aus der Haut fahren' (to jump out of one's skin) and 'die Nase voll haben' (to be fed up) are idiomatic expressions for being angry or having had enough."
+      }
+    }
+  },
+  "test_page": {
+    "loading_test": "Loading test...",
+    "loading_test_info": "Please wait while we prepare the test.",
+    "question_counter": "Question {{current}} of {{total}}",
+    "your_answer_placeholder": "Your answer...",
+    "unsupported_question_type": "Unsupported question type.",
+    "continue_button": "Continue",
+    "finish_test_button": "Finish Test"
+  },
+  "test_result": {
+    "not_found_title": "Test Result Not Found",
+    "not_found_description": "The requested test result could not be found.",
+    "back_to_tests": "Back to Tests",
+    "title": "Test Results: {{testName}}",
+    "completed_at": "Completed on {{date}} at {{time}}",
+    "save_error_heading": "Error Saving Result",
+    "save_error_message": "Your result was calculated, but it could not be saved to your account. Please try again or contact support.",
+    "correct_answers_summary": "correct answers out of",
+    "questions_unit": "questions",
+    "level_badge": "Level",
+    "recommendation_title": "Recommendation",
+    "recommendation_success": "Excellent work! Your score is very high. We recommend exploring higher-level courses to continue perfecting your skills.",
+    "explore_courses": "Explore courses",
+    "recommendation_info": "Good job! You have a good understanding. To strengthen your knowledge, we suggest reviewing courses at this level or focusing on categories where you had more difficulty.",
+    "review_level_courses": "Review courses at this level",
+    "recommendation_warning": "Your score indicates some gaps. We advise you to start with the basic courses at this level to solidify your foundations.",
+    "start_level_courses": "Start courses at this level",
+    "detailed_correction_title": "Detailed Correction",
+    "question_number": "Question",
+    "your_answer": "Your answer:",
+    "correct_answer": "Correct answer:",
+    "not_answered": "Not answered",
+    "explanation": "Explanation:"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We are here to answer all your questions and help you on your learning journey.",
+    "send_message_title": "Send us a message",
+    "name_label": "Name",
+    "name_placeholder": "Your name",
+    "email_label": "Email",
+    "email_placeholder": "Your email address",
+    "message_label": "Message",
+    "message_placeholder": "Your message...",
+    "send_button": "Send Message",
+    "coordinates_title": "Our Coordinates",
+    "address_city": "Yaounde, Cameroon",
+    "address_street": "Learning Street",
+    "map_placeholder": "Location map coming soon"
+  },
+  "login": {
+    "title": "Log In",
+    "description": "Enter your information to access your account.",
+    "email_label": "Email",
+    "email_placeholder": "your@email.com",
+    "password_label": "Password",
+    "loading_button": "Logging in...",
+    "submit_button": "Log In",
+    "or_continue_with": "Or continue with",
+    "loading_google": "Logging in with Google...",
+    "google_button": "Log In with Google",
+    "forgot_password": "Forgot password?",
+    "no_account_text": "Don't have an account?",
+    "signup_link": "Sign Up"
+  },
+  "signup": {
+    "title": "Create an Account",
+    "description": "Enter your information to create your account.",
+    "pseudo_label": "Username",
+    "pseudo_placeholder": "Your username",
+    "email_label": "Email",
+    "email_placeholder": "your@email.com",
+    "password_label": "Password",
+    "loading_button": "Signing up...",
+    "submit_button": "Sign Up",
+    "already_account_text": "Already have an account?",
+    "login_link": "Log In",
+    "no_confirmation_email_text": "Didn't receive the confirmation email?",
+    "resend_email_link": "Resend Email"
+  },
+  "legal": {
+    "title": "Legal Mentions",
+    "intro": "In accordance with the provisions of Law No. 2004-575 of June 21, 2004, for confidence in the digital economy, users of the Deutsch Facile website are informed of the identity of the various parties involved in its creation and monitoring.",
+    "site_edition_title": "Site Edition",
+    "site_edition_desc": "This site, accessible at the URL [Your URL], is published by:",
+    "publisher": "Carel Djuitcha, residing in Yaounde, Cameroon.",
+    "hosting_title": "Hosting",
+    "hosting_desc": "The site is hosted by Vercel Inc., whose registered office is located at 340 S Lemon Ave #4133, Walnut, CA 91789, USA.",
+    "contact_title": "Contact Us",
+    "contact_email": "By email:",
+    "contact_phone": "By phone:",
+    "personal_data_title": "Personal Data",
+    "personal_data_desc1": "The processing of your personal data is governed by our Privacy Policy, available in the dedicated section of our site.",
+    "personal_data_desc2": "In accordance with the Data Protection Act of January 6, 1978, as amended, and European Regulation 2016/679, you have the right to access, rectify, delete, and object to the processing of your personal data. To exercise these rights, please contact us by email at careldjuitcha5@gmail.com.",
+    "intellectual_property_title": "Intellectual Property",
+    "intellectual_property_desc": "All content present on the Deutsch Facile website (texts, images, videos, graphics, logo, icons, sounds, software, etc.) is the exclusive property of Carel Djuitcha or its partners, unless otherwise stated. Any reproduction, representation, modification, publication, adaptation of all or part of the elements of the site, regardless of the means or process used, is prohibited without prior written authorization from Carel Djuitcha."
+  },
+  "forgot_password": {
+    "title": "Forgot Password",
+    "description": "Enter your email address to receive a password reset link.",
+    "email_label": "Email",
+    "email_placeholder": "your@email.com",
+    "loading_button": "Sending...",
+    "submit_button": "Send Reset Link",
+    "back_to_login": "Back to Login"
+  },
+  "resend_confirmation": {
+    "title": "Resend Confirmation Email",
+    "description": "Enter your email address to receive a new confirmation email.",
+    "email_label": "Email",
+    "email_placeholder": "your@email.com",
+    "loading_button": "Sending...",
+    "submit_button": "Resend Email",
+    "back_to_login": "Back to Login"
+  },
+  "account": {
+    "loading_account": "Loading your account...",
+    "welcome_title": "Welcome, {{name}}!",
+    "description": "Manage your profile, track your progress, and access your resources.",
+    "dashboard_tab": "Dashboard",
+    "profile_tab": "Profile",
+    "global_progress_title": "Global Progress",
+    "global_progress_desc": "Overview of your learning journey.",
+    "courses_completed_percentage": "% courses completed",
+    "completed_courses_card": "Completed Courses",
+    "badges_obtained_card": "Badges Obtained",
+    "tests_taken_card": "Tests Taken",
+    "my_courses_title": "My Courses",
+    "my_courses_desc": "Your ongoing and completed courses.",
+    "ongoing_courses_heading": "Ongoing Courses",
+    "no_ongoing_courses": "You have no ongoing courses at the moment. Start a new course!",
+    "resume_course_button": "Resume Course",
+    "completed_courses_heading": "Completed Courses",
+    "completed_status": "Completed",
+    "review_course_button": "Review Course",
+    "no_completed_courses": "You haven't completed any courses yet. Keep learning!",
+    "test_history_title": "Test History",
+    "test_history_desc": "Your results from past tests.",
+    "score_label": "Score",
+    "view_correction_button": "View Correction",
+    "no_tests_taken": "You haven't taken any tests yet. Assess your level!",
+    "take_new_test_button": "Take a New Test",
+    "downloaded_videos_title": "Downloaded Videos",
+    "downloaded_videos_desc": "Access your downloaded course videos for offline learning.",
+    "downloaded_on": "Downloaded on",
+    "watch_offline_button": "Watch Offline",
+    "no_downloaded_videos": "You haven't downloaded any videos yet. Explore our courses to download them!",
+    "explore_courses_to_download": "Explore Courses"
+  },
+  "profile": {
+    "title": "Profile Settings",
+    "description": "Manage your account information and preferences.",
+    "profile_picture": "Profile Picture",
+    "profile_picture_alt": "User profile picture",
+    "upload_info": "Upload a new profile image (max 2MB).",
+    "pseudo": "Username",
+    "pseudo_placeholder": "Your username",
+    "email": "Email",
+    "email_info": "Your email address cannot be changed here.",
+    "saving": "Saving...",
+    "save_changes": "Save Changes",
+    "change_password_title": "Change Password",
+    "new_password": "New Password",
+    "password_placeholder": "Enter your new password",
+    "updating": "Updating...",
+    "change_password_button": "Change Password",
+    "preferences_title": "Preferences",
+    "interface_language": "Interface Language",
+    "select_language_placeholder": "Select a language",
+    "display_mode": "Display Mode",
+    "select_theme_placeholder": "Select a theme",
+    "receive_newsletter": "Receive Newsletter",
+    "data_management_title": "Data Management",
+    "export_data": "Export My Data",
+    "delete_account": "Delete My Account",
+    "deleting": "Deleting...",
+    "delete_account_info": "Deleting your account is irreversible and will result in the loss of all your data.",
+    "logout": "Logout"
+  },
+  "download_app": {
+    "title": "Download Our App",
+    "subtitle": "Access Deutsch Facile directly from your home screen, even offline!",
+    "why_install_title": "Why Install the App?",
+    "why_install_description": "Enjoy an optimized learning experience with exclusive features.",
+    "benefit1": "Instant Access",
+    "benefit1_description": "Launch the app with a single tap, without going through the browser.",
+    "benefit2": "Offline Learning",
+    "benefit2_description": "Download courses and learn anywhere, even without an internet connection.",
+    "benefit3": "Improved Performance",
+    "benefit3_description": "A faster and smoother app for a better user experience.",
+    "benefit4": "Personalized Notifications",
+    "benefit4_description": "Receive reminders and updates so you don't miss anything in your progress.",
+    "how_to_install_title": "How to Install the App?",
+    "android_title": "On Android",
+    "android_visual_alt": "Android installation instructions",
+    "android_step1": "Open the site in Chrome.",
+    "android_step2": "Tap the 'Add to Home Screen' button or the install icon in the address bar.",
+    "android_note": "Steps may vary slightly depending on your Android version and browser.",
+    "ios_title": "On iOS (iPhone/iPad)",
+    "ios_visual_alt": "iOS installation instructions",
+    "ios_step1_full": "Open the site in Safari and tap the share icon",
+    "ios_step2_full": "Scroll down and select 'Add to Home Screen'",
+    "ios_note_full": "PWA installation on iOS is only supported via Safari.",
+    "desktop_title": "On Desktop (Chrome/Edge)",
+    "desktop_visual_alt": "Desktop installation instructions",
+    "desktop_step1": "Open the site in Chrome or Edge.",
+    "desktop_step2": "Click the install icon (often a small house or screen with an arrow) in the address bar.",
+    "desktop_note": "PWA installation is supported by most Chromium-based browsers.",
+    "faq_title": "Frequently Asked Questions",
+    "faq_q1_title": "Is the app free?",
+    "faq_q1_answer": "Yes, the Deutsch Facile app is completely free to download and use. Some advanced content may require registration.",
+    "faq_q2_title": "Does the app work offline?",
+    "faq_q2_answer": "Yes, once installed, you can download specific courses to access them offline, ideal for learning on the go.",
+    "faq_q3_title": "Is the app available on app stores?",
+    "faq_q3_answer": "No, Deutsch Facile is a Progressive Web App (PWA). It installs directly from your web browser, without going through an app store. This ensures instant updates and multi-platform compatibility."
+  },
+  "pwa": {
+    "install_button_ios": "Install App (iOS)",
+    "install_button_generic": "Install App",
+    "ios_instructions_title": "Install App on iOS",
+    "ios_instructions_description": "To install this app on your home screen, follow these steps:",
+    "ios_step1": "Tap the share icon at the bottom of the screen",
+    "ios_step2": "Select 'Add to Home Screen'",
+    "ios_note": "PWA installation on iOS is only supported via Safari.",
+    "add_to_home_screen_icon_alt": "Add to Home Screen icon"
+  },
+  "toast": {
+    "login_success": "Login successful!",
+    "signup_success": "Sign up successful! Please check your email to confirm your account.",
+    "logout_success": "Logout successful.",
+    "reset_password_success": "A password reset link has been sent to your email.",
+    "resend_confirmation_success": "A new confirmation email has been sent.",
+    "google_signin_redirect": "Redirecting to Google for login...",
+    "profile_updated_description": "Your profile has been updated successfully.",
+    "password_updated_description": "Your password has been updated successfully.",
+    "language_changed_description": "Language changed to {{lang}}.",
+    "theme_changed_description": "Theme changed to {{newTheme}}.",
+    "profile_upload_not_logged_in": "You must be logged in to upload a profile picture.",
+    "profile_upload_in_progress_description": "Uploading profile picture...",
+    "profile_picture_updated_description": "Profile picture updated successfully.",
+    "profile_upload_error_description": "Failed to upload profile picture.",
+    "newsletter_dev_description": "Newsletter subscription feature is under development.",
+    "export_data_dev_description": "Data export feature is under development.",
+    "delete_account_dev_description": "Account deletion is a sensitive operation and must be handled server-side. This feature is under development.",
+    "course_not_found_title": "Course not found",
+    "course_not_found_description": "The requested course could not be found. Redirecting to catalog.",
+    "course_started_title": "Course started!",
+    "course_started_description": "You have started the course: {{courseId}}.",
+    "lesson_completed_title": "Lesson completed!",
+    "lesson_completed_description": "Congratulations, you have completed the lesson: {{courseTitle}}.",
+    "lesson_marked_complete_title": "Lesson marked as complete!",
+    "lesson_marked_complete_description": "Lesson {{courseTitle}} has been marked as complete.",
+    "download_login_required": "Please log in to download videos.",
+    "video_not_available": "Video not available for download.",
+    "video_download_in_progress": "Video download in progress...",
+    "video_download_success": "Video '{{courseTitle}}' downloaded successfully!",
+    "video_download_error": "Failed to download video: {{error}}",
+    "service_worker_not_available": "Service Worker is not available for offline download.",
+    "test_not_found_title": "Test not found",
+    "test_not_found_description": "The requested test could not be found. Redirecting to tests page.",
+    "navigation_restricted_title": "Navigation restricted",
+    "navigation_restricted_description": "You cannot leave the test before completing it.",
+    "answer_missing_title": "Missing Answer",
+    "answer_missing_description": "Please answer the question before continuing.",
+    "error_title": "Error",
+    "save_results_error_not_logged_in": "You must be logged in to save your results.",
+    "test_completed_title": "Test completed!",
+    "test_completed_description": "Congratulations! Your score is {{score}}%.",
+    "save_error_title": "Save Error"
+  },
+  "validation": {
+    "email_invalid": "Please enter a valid email address.",
+    "password_min_length": "Password must be at least 6 characters long.",
+    "pseudo_min_length": "Username must be at least 2 characters long."
+  },
+  "notfound": {
+    "title": "Page not found",
+    "return_home": "Return to homepage"
+  },
+  "common": {
+    "level_A1": "A1 (Beginner)",
+    "level_A2": "A2 (Elementary)",
+    "level_B1": "B1 (Intermediate)",
+    "level_B2": "B2 (Upper-Intermediate)",
+    "level_C1": "C1 (Advanced)",
+    "level_C2": "C2 (Proficiency)",
+    "category_Grammaire": "Grammar",
+    "category_Vocabulaire": "Vocabulary",
+    "category_Oral": "Speaking",
+    "category_Compréhension": "Listening/Reading",
+    "category_Écrit": "Writing",
+    "category_Général": "General",
+    "category_Littérature": "Literature",
+    "loading": "Loading..."
+  },
+  "language": {
+    "fr": "French",
+    "en": "English",
+    "de": "German"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "confirm": {
+    "delete_account": "Are you sure you want to delete your account? This action is irreversible."
+  },
+  "global_search": {
+    "placeholder": "Search...",
+    "short_placeholder": "Search",
+    "input_placeholder": "Search courses, tests, pages...",
+    "results_heading": "Results",
+    "searching": "Searching...",
+    "no_results": "No results found.",
+    "type_to_search": "Start typing to search."
+  }
+}

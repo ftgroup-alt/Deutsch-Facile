@@ -1,0 +1,691 @@
+{
+  "header": {
+    "app_name": "Deutsch Facile",
+    "home": "Startseite",
+    "courses": "Kurse",
+    "tests": "Tests",
+    "contact": "Kontakt",
+    "open_menu": "Menü öffnen",
+    "my_account": "Mein Konto",
+    "logout": "Abmelden",
+    "login": "Anmelden",
+    "signup": "Registrieren",
+    "user_fallback": "Benutzer"
+  },
+  "footer": {
+    "app_name": "Deutsch Facile",
+    "address": "Lernstraße 123, 75001 Paris, Frankreich",
+    "all_rights_reserved": "Alle Rechte vorbehalten.",
+    "legal_mentions": "Impressum",
+    "download_app": "App herunterladen"
+  },
+  "index": {
+    "hero_title": "Deutsch meistern, ganz einfach.",
+    "hero_subtitle": "Ihr persönlicher Weg zum Deutschlernen, vom Anfänger bis zum Fortgeschrittenen, mit interaktiven Kursen und praktischen Tests.",
+    "view_courses": "Kurse ansehen",
+    "start_adventure": "Abenteuer starten",
+    "carousel_slide1_title": "Lernen Sie in Ihrem Tempo",
+    "carousel_slide1_description": "Interaktive Lektionen für alle Niveaus, konzipiert für einen reibungslosen und effektiven Fortschritt.",
+    "carousel_slide2_title": "Testen Sie Ihr Wissen",
+    "carousel_slide2_description": "Umfassende Tests für jedes Niveau und jede Kategorie, mit detaillierten Korrekturen, um Ihnen bei der Verbesserung zu helfen.",
+    "carousel_slide3_title": "Verfolgen Sie Ihren Fortschritt",
+    "carousel_slide3_description": "Ein intuitives Dashboard zur Visualisierung Ihrer Erfolge, Stärken und Bereiche, die gestärkt werden müssen.",
+    "features_title": "Warum Deutsch Facile wählen?",
+    "features_subtitle": "Wir bieten Ihnen die notwendigen Werkzeuge für ein erfolgreiches und motivierendes Deutschlernen.",
+    "feature1_title": "Strukturierte Kurse",
+    "feature1_description": "Klare und progressive Lektionen, die Grammatik, Wortschatz, Sprechen und Schreiben abdecken.",
+    "feature2_title": "Interaktive Tests",
+    "feature2_description": "Bewerten Sie Ihre Fähigkeiten mit Quiz und Prüfungen, die dem GER entsprechen.",
+    "feature3_title": "Fortschrittsverfolgung",
+    "feature3_description": "Visualisieren Sie Ihren Fortschritt und identifizieren Sie Ihre Schwachstellen für gezieltes Lernen.",
+    "feature4_title": "Offline-Zugriff",
+    "feature4_description": "Laden Sie Ihre Lektionen herunter und lernen Sie überall, auch ohne Internetverbindung.",
+    "cta_title": "Bereit, mit dem Lernen zu beginnen?",
+    "cta_subtitle": "Schließen Sie sich Tausenden von Lernenden an und meistern Sie Deutsch noch heute.",
+    "cta_button_courses": "Kurse erkunden",
+    "cta_button_signup": "Kostenlos registrieren"
+  },
+  "courses": {
+    "title": "Unsere Deutschkurse",
+    "subtitle": "Entdecken Sie unseren Katalog interaktiver Kurse, angepasst an alle GER-Niveaus.",
+    "level_filter": "Niveau",
+    "category_filter": "Kategorie",
+    "all_levels": "Alle Niveaus",
+    "all_categories": "Alle Kategorien",
+    "reset_filters": "Filter zurücksetzen",
+    "free_access": "Kostenloser Zugang",
+    "registration_required": "Registrierung erforderlich",
+    "duration_unit": "Min.",
+    "no_courses_found": "Keine Kurse für die ausgewählten Filter gefunden."
+  },
+  "courses_data": {
+    "a1_salutations": {
+      "title": "A1 - Begrüßungen und Vorstellungen",
+      "description": "Lernen Sie die Grundlagen, um sich auf Deutsch zu begrüßen und vorzustellen."
+    },
+    "a1_present_indicatif": {
+      "title": "A1 - Das Präsens",
+      "description": "Meistern Sie die Konjugation regelmäßiger Verben im Präsens."
+    },
+    "a2_conversations": {
+      "title": "A2 - Alltägliche Gespräche",
+      "description": "Entwickeln Sie Ihre Fähigkeit, in alltäglichen Situationen zu kommunizieren."
+    },
+    "a2_dialogues": {
+      "title": "A2 - Verstehen einfacher Dialoge",
+      "description": "Verbessern Sie Ihr Hörverständnis mit Dialogen aus dem Alltag."
+    },
+    "b1_subjonctif": {
+      "title": "B1 - Der Konjunktiv I und II",
+      "description": "Verstehen und verwenden Sie die Konjunktivformen, um Wünsche oder Hypothesen auszudrücken."
+    },
+    "b1_email_formel": {
+      "title": "B1 - Eine formelle E-Mail schreiben",
+      "description": "Lernen Sie die Konventionen zum Schreiben professioneller E-Mails auf Deutsch."
+    },
+    "b2_article_presse": {
+      "title": "B2 - Analyse von Presseartikeln",
+      "description": "Entwickeln Sie Ihr Verständnis komplexer Texte und Ihr kritisches Denken."
+    },
+    "b2_debat": {
+      "title": "B2 - An einer Debatte teilnehmen",
+      "description": "Erwerben Sie die Fähigkeiten, Ihre Meinung auf Deutsch auszudrücken und zu verteidigen."
+    },
+    "c1_dissertation": {
+      "title": "C1 - Die akademische Dissertation",
+      "description": "Meistern Sie die Struktur und den Stil des akademischen Schreibens auf Deutsch."
+    },
+    "c1_nuances": {
+      "title": "C1 - Nuancen des fortgeschrittenen Wortschatzes",
+      "description": "Bereichern Sie Ihr Lexikon mit idiomatischen Ausdrücken und präzisen Synonymen."
+    },
+    "a1_restaurant": {
+      "title": "A1 - Im Restaurant",
+      "description": "Bestellen und interagieren Sie in einem deutschen Restaurant."
+    },
+    "a2_perfekt": {
+      "title": "A2 - Das Perfekt",
+      "description": "Lernen Sie, das Perfekt zu bilden und zu verwenden, um Ereignisse zu erzählen."
+    },
+    "b1_reportage_tv": {
+      "title": "B1 - Einen Fernsehbericht verstehen",
+      "description": "Entwickeln Sie Ihr Hörverständnis mit Nachrichtenberichten."
+    },
+    "b2_affaires": {
+      "title": "B2 - Geschäftsvokabular",
+      "description": "Erwerben Sie den wesentlichen Wortschatz für die Berufswelt."
+    },
+    "c1_presentation": {
+      "title": "C1 - Eine mündliche Präsentation halten",
+      "description": "Bereiten Sie komplexe Präsentationen vor und halten Sie diese mühelos."
+    },
+    "c2_litterature": {
+      "title": "C2 - Einführung in die deutsche Literatur",
+      "description": "Erkunden Sie literarische Werke und analysieren Sie klassische Texte."
+    }
+  },
+  "course_detail": {
+    "back_to_catalog": "Zurück zum Katalog",
+    "demo_info": "Dies ist eine Demoseite. Der tatsächliche Kursinhalt würde hier angezeigt werden.",
+    "resume_course": "Kurs fortsetzen",
+    "start_course": "Kurs starten"
+  },
+  "lesson": {
+    "back_to_detail": "Zurück zu den Kursdetails",
+    "video_unsupported": "Ihr Browser unterstützt das Video-Tag nicht.",
+    "mark_as_complete": "Als abgeschlossen markieren",
+    "download_video": "Video herunterladen",
+    "downloading_video": "Wird heruntergeladen...",
+    "video_downloaded": "Video heruntergeladen",
+    "download_login_info": "Melden Sie sich an, um Videos herunterzuladen.",
+    "next_course_title": "Nächster Kurs",
+    "congratulations_title": "Herzlichen Glückwunsch!",
+    "go_to_next_course": "Zum nächsten Kurs",
+    "section_completed": "Sie haben diesen Kursabschnitt abgeschlossen!",
+    "access_restricted_title": "Zugriff eingeschränkt",
+    "access_restricted_description": "Dieser Kurs ist nicht kostenlos. Bitte registrieren Sie sich oder melden Sie sich an, um darauf zuzugreifen.",
+    "signup_button": "Registrieren",
+    "loading_course": "Kurs wird geladen...",
+    "loading_course_info": "Bitte warten Sie, während wir Ihre Lektion vorbereiten."
+  },
+  "tests": {
+    "title": "Unsere Bewertungstests",
+    "subtitle": "Bewerten Sie Ihr Deutschniveau mit unseren umfassenden Tests und erhalten Sie detaillierte Korrekturen.",
+    "by_level_card_title": "Tests nach Niveau",
+    "by_level_card_desc": "Tests, die an jedes GER-Niveau (A1 bis C2) angepasst sind.",
+    "detailed_correction_card_title": "Detaillierte Korrektur",
+    "detailed_correction_card_desc": "Erhalten Sie klare Erklärungen für jede Antwort, ob richtig oder falsch.",
+    "progress_tracking_card_title": "Fortschrittsverfolgung",
+    "progress_tracking_card_desc": "Visualisieren Sie Ihre Ergebnisse und Ihren Fortschritt im Laufe der Zeit.",
+    "level_filter": "Niveau",
+    "category_filter": "Kategorie",
+    "all_levels": "Alle Niveaus",
+    "all_categories": "Alle Kategorien",
+    "reset_filters": "Filter zurücksetzen",
+    "available_tests_title": "Verfügbare Tests",
+    "duration_unit": "Min.",
+    "start_test_button": "Test starten",
+    "login_to_start": "Zum Starten anmelden",
+    "no_tests_found": "Keine Tests für die ausgewählten Filter gefunden.",
+    "ready_to_start_title": "Bereit, Ihr Deutsch zu bewerten?",
+    "access_info": "Registrieren Sie sich kostenlos, um auf alle unsere Tests zuzugreifen und Ihren Fortschritt zu verfolgen.",
+    "signup_for_tests": "Für Tests registrieren"
+  },
+  "tests_data": {
+    "a1_grammaire_1": {
+      "name": "A1 - Grundgrammatik 1",
+      "description": "Testen Sie Ihr Wissen über die Grundlagen der deutschen Grammatik.",
+      "q1": {
+        "question": "Was ist der Plural von 'Buch'?",
+        "option1": "Bücher",
+        "option2": "Buchen",
+        "option3": "Buchs",
+        "correct": "Bücher",
+        "explanation": "Der Plural von 'Buch' ist 'Bücher'. Es ist ein neutrales Nomen, das im Plural einen Umlaut und die Endung -er erhält."
+      },
+      "q2": {
+        "question": "Konjugieren Sie 'sein' (to be) in der 1. Person Singular (ich).",
+        "option1": "bin",
+        "option2": "bist",
+        "option3": "ist",
+        "correct": "bin",
+        "explanation": "Die Konjugation von 'sein' in der 1. Person Singular ist 'ich bin'."
+      },
+      "q3": {
+        "question": "Welchen unbestimmten Artikel würden Sie für 'Tisch' verwenden?",
+        "option1": "ein",
+        "option2": "eine",
+        "option3": "einen",
+        "correct": "ein",
+        "explanation": "'Tisch' ist maskulin, daher ist der unbestimmte Artikel im Nominativ 'ein'."
+      },
+      "q4": {
+        "question": "Übersetzen Sie: 'Ich spreche Deutsch.'",
+        "correct": "Ich spreche Deutsch.",
+        "explanation": "Der korrekte Satz ist 'Ich spreche Deutsch.'."
+      },
+      "q5": {
+        "question": "Wählen Sie die korrekten Personalpronomen für 'er', 'sie', 'wir'.",
+        "option1": "er",
+        "option2": "sie",
+        "option3": "es",
+        "option4": "wir",
+        "option5": "ihr",
+        "correct1": "er",
+        "correct2": "sie",
+        "correct3": "wir",
+        "explanation": "Die korrekten Personalpronomen sind 'er' (he), 'sie' (she) und 'wir' (we)."
+      }
+    },
+    "a1_vocabulaire_1": {
+      "name": "A1 - Alltagsvokabular 1",
+      "description": "Testen Sie Ihr Grundvokabular für den Alltag.",
+      "q1": {
+        "question": "Was ist das deutsche Wort für 'Guten Morgen'?",
+        "option1": "Guten Morgen",
+        "option2": "Guten Tag",
+        "option3": "Gute Nacht",
+        "correct": "Guten Morgen",
+        "explanation": "'Guten Morgen' wird zur Begrüßung am Morgen verwendet."
+      },
+      "q2": {
+        "question": "Übersetzen Sie: 'Vielen Dank.'",
+        "correct": "Vielen Dank.",
+        "explanation": "Die korrekte Übersetzung ist 'Vielen Dank.'."
+      }
+    },
+    "a2_vocabulaire_1": {
+      "name": "A2 - Fortgeschrittenes Vokabular 1",
+      "description": "Testen Sie Ihr Vokabular zu komplexeren Themen.",
+      "q1": {
+        "question": "Was ist das deutsche Wort für 'Bahnhof'?",
+        "option1": "Bahnhof",
+        "option2": "Flughafen",
+        "option3": "Bushaltestelle",
+        "correct": "Bahnhof",
+        "explanation": "'Bahnhof' bedeutet Bahnhof."
+      },
+      "q2": {
+        "question": "Übersetzen Sie: 'Ich möchte einen Kaffee bestellen.'",
+        "correct": "Ich möchte einen Kaffee bestellen.",
+        "explanation": "Der korrekte Satz ist 'Ich möchte einen Kaffee bestellen.'."
+      },
+      "q3": {
+        "question": "Wählen Sie die Wörter aus, die mit Reisen zu tun haben.",
+        "option1": "Reise",
+        "option2": "Flugzeug",
+        "option3": "Buch",
+        "option4": "Zug",
+        "option5": "Tisch",
+        "correct1": "Reise",
+        "correct2": "Flugzeug",
+        "correct3": "Zug",
+        "explanation": "Die Wörter, die mit Reisen zu tun haben, sind 'Reise' (Reise), 'Flugzeug' (Flugzeug) und 'Zug' (Zug)."
+      }
+    },
+    "a2_grammaire_1": {
+      "name": "A2 - Mittelstufe Grammatik 1",
+      "description": "Testen Sie Ihr Wissen über grammatikalische Konzepte auf A2-Niveau.",
+      "q1": {
+        "question": "Welcher grammatikalische Fall wird nach der Präposition 'mit' verwendet?",
+        "option1": "Dativ",
+        "option2": "Akkusativ",
+        "option3": "Nominativ",
+        "correct": "Dativ",
+        "explanation": "Die Präposition 'mit' wird immer vom Dativ gefolgt."
+      },
+      "q2": {
+        "question": "Übersetzen Sie: 'Sie geht ins Kino.'",
+        "correct": "Sie geht ins Kino.",
+        "explanation": "Der korrekte Satz ist 'Sie geht ins Kino.' ('ins' ist eine Kontraktion von 'in das')."
+      }
+    },
+    "b1_general_1": {
+      "name": "B1 - Allgemeiner Test 1",
+      "description": "Ein allgemeiner Test zur Bewertung Ihres B1-Niveaus in Grammatik, Wortschatz und Verständnis.",
+      "q1": {
+        "question": "Was ist das deutsche Wort für 'nachhaltige Entwicklung'?",
+        "option1": "Nachhaltigkeit",
+        "option2": "Umweltschutz",
+        "option3": "Wirtschaftswachstum",
+        "correct": "Nachhaltigkeit",
+        "explanation": "'Nachhaltigkeit' bedeutet nachhaltige Entwicklung."
+      },
+      "q2": {
+        "question": "Übersetzen Sie: 'Ich stimme Ihnen zu.'",
+        "correct": "Ich bin Ihrer Meinung.",
+        "explanation": "Der korrekte Satz ist 'Ich bin Ihrer Meinung.' oder 'Ich stimme Ihnen zu.'."
+      },
+      "q3": {
+        "question": "Wählen Sie die Verben aus, die mit 'haben' verwendet werden können, um das Perfekt zu bilden.",
+        "option1": "gehen",
+        "option2": "schlafen",
+        "option3": "essen",
+        "option4": "fahren",
+        "option5": "bleiben",
+        "correct1": "schlafen",
+        "correct2": "essen",
+        "explanation": "'Schlafen' (to sleep) und 'essen' (to eat) bilden das Perfekt mit 'haben'. Verben der Bewegung oder Zustandsänderung wie 'gehen', 'fahren', 'bleiben' verwenden 'sein'."
+      }
+    },
+    "b2_grammaire_1": {
+      "name": "B2 - Fortgeschrittene Grammatik 1",
+      "description": "Testen Sie Ihre Beherrschung komplexer grammatikalischer Strukturen auf B2-Niveau.",
+      "q1": {
+        "question": "Was ist die korrekte Form des Konjunktivs II für 'würde' (conditional) in der 3. Person Singular?",
+        "option1": "würde",
+        "option2": "würdest",
+        "option3": "würden",
+        "correct": "würde",
+        "explanation": "Die korrekte Form ist 'er/sie/es würde'."
+      },
+      "q2": {
+        "question": "Übersetzen Sie: 'Trotz des Regens sind wir spazieren gegangen.'",
+        "correct": "Trotz des Regens sind wir spazieren gegangen.",
+        "explanation": "Die Präposition 'trotz' wird vom Genitiv gefolgt. 'Spazieren gehen' ist ein gebräuchlicher Ausdruck."
+      }
+    },
+    "c1_vocabulaire_1": {
+      "name": "C1 - Spezialisiertes Vokabular 1",
+      "description": "Testen Sie Ihr Wissen über spezialisiertes und abstraktes Vokabular auf C1-Niveau.",
+      "q1": {
+        "question": "Was ist das deutsche Wort für 'Globalisierung'?",
+        "option1": "Globalisierung",
+        "option2": "Internationalisierung",
+        "option3": "Weltwirtschaft",
+        "correct": "Globalisierung",
+        "explanation": "'Globalisierung' ist der korrekte Begriff für Globalisierung."
+      },
+      "q2": {
+        "question": "Übersetzen Sie: 'Es ist unerlässlich, Maßnahmen zu ergreifen.'",
+        "correct": "Es ist unerlässlich, Maßnahmen zu ergreifen.",
+        "explanation": "Der korrekte Satz ist 'Es ist unerlässlich, Maßnahmen zu ergreifen.'."
+      }
+    },
+    "c2_general_1": {
+      "name": "C2 - Allgemeiner Test 1",
+      "description": "Ein umfassender Test zur Bewertung Ihres C2-Niveaus, einschließlich Aspekten der Grammatik, des Wortschatzes und des schriftlichen Ausdrucks.",
+      "q1": {
+        "question": "Was ist das deutsche Wort für 'Souveränität'?",
+        "option1": "Souveränität",
+        "option2": "Herrschaft",
+        "option3": "Autonomie",
+        "correct": "Souveränität",
+        "explanation": "'Souveränität' ist der präziseste Begriff für Souveränität."
+      },
+      "q2": {
+        "question": "Übersetzen Sie: 'Die Komplexität der Situation erfordert eine eingehende Analyse.'",
+        "correct": "Die Komplexität der Situation erfordert eine eingehende Analyse.",
+        "explanation": "Der korrekte Satz ist 'Die Komplexität der Situation erfordert eine eingehende Analyse.'."
+      },
+      "q3": {
+        "question": "Wählen Sie die idiomatischen Ausdrücke aus, die 'wütend sein' bedeuten.",
+        "option1": "aus der Haut fahren",
+        "option2": "ein Auge zudrücken",
+        "option3": "die Nase voll haben",
+        "option4": "ins Gras beißen",
+        "option5": "jemandem auf den Wecker gehen",
+        "correct1": "aus der Haut fahren",
+        "correct2": "die Nase voll haben",
+        "explanation": "'Aus der Haut fahren' (to jump out of one's skin) und 'die Nase voll haben' (to be fed up) sind idiomatische Ausdrücke für Wut oder genug haben."
+      }
+    }
+  },
+  "test_page": {
+    "loading_test": "Test wird geladen...",
+    "loading_test_info": "Bitte warten Sie, während wir den Test vorbereiten.",
+    "question_counter": "Frage {{current}} von {{total}}",
+    "your_answer_placeholder": "Ihre Antwort...",
+    "unsupported_question_type": "Nicht unterstützter Fragetyp.",
+    "continue_button": "Weiter",
+    "finish_test_button": "Test beenden"
+  },
+  "test_result": {
+    "not_found_title": "Testergebnis nicht gefunden",
+    "not_found_description": "Das angeforderte Testergebnis konnte nicht gefunden werden.",
+    "back_to_tests": "Zurück zu den Tests",
+    "title": "Testergebnisse: {{testName}}",
+    "completed_at": "Abgeschlossen am {{date}} um {{time}}",
+    "save_error_heading": "Fehler beim Speichern des Ergebnisses",
+    "save_error_message": "Ihr Ergebnis wurde berechnet, konnte aber nicht in Ihrem Konto gespeichert werden. Bitte versuchen Sie es erneut oder kontaktieren Sie den Support.",
+    "correct_answers_summary": "richtige Antworten von",
+    "questions_unit": "Fragen",
+    "level_badge": "Niveau",
+    "recommendation_title": "Empfehlung",
+    "recommendation_success": "Ausgezeichnete Arbeit! Ihre Punktzahl ist sehr hoch. Wir empfehlen Ihnen, Kurse auf höherem Niveau zu erkunden, um Ihre Fähigkeiten weiter zu perfektionieren.",
+    "explore_courses": "Kurse erkunden",
+    "recommendation_info": "Gute Arbeit! Sie haben ein gutes Verständnis. Um Ihr Wissen zu festigen, empfehlen wir Ihnen, die Kurse dieses Niveaus zu wiederholen oder sich auf Kategorien zu konzentrieren, in denen Sie mehr Schwierigkeiten hatten.",
+    "review_level_courses": "Kurse dieses Niveaus wiederholen",
+    "recommendation_warning": "Ihre Punktzahl weist auf einige Lücken hin. Wir empfehlen Ihnen, mit den Grundkursen dieses Niveaus zu beginnen, um Ihre Grundlagen zu festigen.",
+    "start_level_courses": "Kurse dieses Niveaus starten",
+    "detailed_correction_title": "Detaillierte Korrektur",
+    "question_number": "Frage",
+    "your_answer": "Ihre Antwort:",
+    "correct_answer": "Richtige Antwort:",
+    "not_answered": "Nicht beantwortet",
+    "explanation": "Erklärung:"
+  },
+  "contact": {
+    "title": "Kontaktieren Sie uns",
+    "subtitle": "Wir sind hier, um alle Ihre Fragen zu beantworten und Sie auf Ihrem Lernweg zu unterstützen.",
+    "send_message_title": "Senden Sie uns eine Nachricht",
+    "name_label": "Name",
+    "name_placeholder": "Ihr Name",
+    "email_label": "E-Mail",
+    "email_placeholder": "Ihre E-Mail-Adresse",
+    "message_label": "Nachricht",
+    "message_placeholder": "Ihre Nachricht...",
+    "send_button": "Nachricht senden",
+    "coordinates_title": "Unsere Kontaktdaten",
+    "address_city": "Yaoundé, Kamerun",
+    "address_street": "Lernstraße",
+    "map_placeholder": "Standortkarte folgt"
+  },
+  "login": {
+    "title": "Anmelden",
+    "description": "Geben Sie Ihre Daten ein, um auf Ihr Konto zuzugreifen.",
+    "email_label": "E-Mail",
+    "email_placeholder": "ihre@email.com",
+    "password_label": "Passwort",
+    "loading_button": "Anmelden...",
+    "submit_button": "Anmelden",
+    "or_continue_with": "Oder weiter mit",
+    "loading_google": "Mit Google anmelden...",
+    "google_button": "Mit Google anmelden",
+    "forgot_password": "Passwort vergessen?",
+    "no_account_text": "Sie haben noch kein Konto?",
+    "signup_link": "Registrieren"
+  },
+  "signup": {
+    "title": "Konto erstellen",
+    "description": "Geben Sie Ihre Daten ein, um Ihr Konto zu erstellen.",
+    "pseudo_label": "Benutzername",
+    "pseudo_placeholder": "Ihr Benutzername",
+    "email_label": "E-Mail",
+    "email_placeholder": "ihre@email.com",
+    "password_label": "Passwort",
+    "loading_button": "Registrieren...",
+    "submit_button": "Registrieren",
+    "already_account_text": "Sie haben bereits ein Konto?",
+    "login_link": "Anmelden",
+    "no_confirmation_email_text": "Bestätigungs-E-Mail nicht erhalten?",
+    "resend_email_link": "E-Mail erneut senden"
+  },
+  "legal": {
+    "title": "Impressum",
+    "intro": "Gemäß den Bestimmungen des Gesetzes Nr. 2004-575 vom 21. Juni 2004 über das Vertrauen in die digitale Wirtschaft werden die Nutzer der Website Deutsch Facile über die Identität der verschiedenen Akteure bei der Erstellung und Überwachung informiert.",
+    "site_edition_title": "Herausgeber der Website",
+    "site_edition_desc": "Diese Website, zugänglich unter der URL [Ihre URL], wird herausgegeben von:",
+    "publisher": "Carel Djuitcha, wohnhaft in Yaoundé, Kamerun.",
+    "hosting_title": "Hosting",
+    "hosting_desc": "Die Website wird von Vercel Inc. gehostet, deren Hauptsitz sich in 340 S Lemon Ave #4133, Walnut, CA 91789, USA befindet.",
+    "contact_title": "Kontakt",
+    "contact_email": "Per E-Mail:",
+    "contact_phone": "Per Telefon:",
+    "personal_data_title": "Persönliche Daten",
+    "personal_data_desc1": "Die Verarbeitung Ihrer personenbezogenen Daten unterliegt unserer Datenschutzrichtlinie, die im entsprechenden Abschnitt unserer Website verfügbar ist.",
+    "personal_data_desc2": "Gemäß dem Datenschutzgesetz vom 6. Januar 1978 in der geänderten Fassung und der Europäischen Verordnung 2016/679 haben Sie das Recht auf Zugang, Berichtigung, Löschung und Widerspruch gegen die Verarbeitung Ihrer personenbezogenen Daten. Um diese Rechte auszuüben, kontaktieren Sie uns bitte per E-Mail unter careldjuitcha5@gmail.com.",
+    "intellectual_property_title": "Geistiges Eigentum",
+    "intellectual_property_desc": "Alle Inhalte auf der Website Deutsch Facile (Texte, Bilder, Videos, Grafiken, Logo, Icons, Sounds, Software usw.) sind, sofern nicht anders angegeben, ausschließliches Eigentum von Carel Djuitcha oder seinen Partnern. Jede Vervielfältigung, Darstellung, Änderung, Veröffentlichung, Anpassung aller oder eines Teils der Elemente der Website, unabhängig von den verwendeten Mitteln oder Verfahren, ist ohne vorherige schriftliche Genehmigung von Carel Djuitcha untersagt."
+  },
+  "forgot_password": {
+    "title": "Passwort vergessen",
+    "description": "Geben Sie Ihre E-Mail-Adresse ein, um einen Link zur Passwortrücksetzung zu erhalten.",
+    "email_label": "E-Mail",
+    "email_placeholder": "ihre@email.com",
+    "loading_button": "Senden...",
+    "submit_button": "Link zur Rücksetzung senden",
+    "back_to_login": "Zurück zur Anmeldung"
+  },
+  "resend_confirmation": {
+    "title": "Bestätigungs-E-Mail erneut senden",
+    "description": "Geben Sie Ihre E-Mail-Adresse ein, um eine neue Bestätigungs-E-Mail zu erhalten.",
+    "email_label": "E-Mail",
+    "email_placeholder": "ihre@email.com",
+    "loading_button": "Senden...",
+    "submit_button": "E-Mail erneut senden",
+    "back_to_login": "Zurück zur Anmeldung"
+  },
+  "account": {
+    "loading_account": "Ihr Konto wird geladen...",
+    "welcome_title": "Willkommen, {{name}}!",
+    "description": "Verwalten Sie Ihr Profil, verfolgen Sie Ihren Fortschritt und greifen Sie auf Ihre Ressourcen zu.",
+    "dashboard_tab": "Dashboard",
+    "profile_tab": "Profil",
+    "global_progress_title": "Globaler Fortschritt",
+    "global_progress_desc": "Übersicht über Ihre Lernreise.",
+    "courses_completed_percentage": "% Kurse abgeschlossen",
+    "completed_courses_card": "Abgeschlossene Kurse",
+    "badges_obtained_card": "Erhaltene Abzeichen",
+    "tests_taken_card": "Abgelegte Tests",
+    "my_courses_title": "Meine Kurse",
+    "my_courses_desc": "Ihre laufenden und abgeschlossenen Kurse.",
+    "ongoing_courses_heading": "Laufende Kurse",
+    "no_ongoing_courses": "Sie haben derzeit keine laufenden Kurse. Starten Sie einen neuen Kurs!",
+    "resume_course_button": "Kurs fortsetzen",
+    "completed_courses_heading": "Abgeschlossene Kurse",
+    "completed_status": "Abgeschlossen",
+    "review_course_button": "Kurs überprüfen",
+    "no_completed_courses": "Sie haben noch keine Kurse abgeschlossen. Lernen Sie weiter!",
+    "test_history_title": "Testhistorie",
+    "test_history_desc": "Ihre Ergebnisse aus vergangenen Tests.",
+    "score_label": "Punktzahl",
+    "view_correction_button": "Korrektur ansehen",
+    "no_tests_taken": "Sie haben noch keine Tests abgelegt. Bewerten Sie Ihr Niveau!",
+    "take_new_test_button": "Neuen Test ablegen",
+    "downloaded_videos_title": "Heruntergeladene Videos",
+    "downloaded_videos_desc": "Greifen Sie auf Ihre heruntergeladenen Kursvideos für das Offline-Lernen zu.",
+    "downloaded_on": "Heruntergeladen am",
+    "watch_offline_button": "Offline ansehen",
+    "no_downloaded_videos": "Sie haben noch keine Videos heruntergeladen. Erkunden Sie unsere Kurse, um sie herunterzuladen!",
+    "explore_courses_to_download": "Kurse erkunden"
+  },
+  "profile": {
+    "title": "Profileinstellungen",
+    "description": "Verwalten Sie Ihre Kontoinformationen und Präferenzen.",
+    "profile_picture": "Profilbild",
+    "profile_picture_alt": "Benutzerprofilbild",
+    "upload_info": "Laden Sie ein neues Profilbild hoch (max. 2MB).",
+    "pseudo": "Benutzername",
+    "pseudo_placeholder": "Ihr Benutzername",
+    "email": "E-Mail",
+    "email_info": "Ihre E-Mail-Adresse kann hier nicht geändert werden.",
+    "saving": "Speichern...",
+    "save_changes": "Änderungen speichern",
+    "change_password_title": "Passwort ändern",
+    "new_password": "Neues Passwort",
+    "password_placeholder": "Geben Sie Ihr neues Passwort ein",
+    "updating": "Aktualisieren...",
+    "change_password_button": "Passwort ändern",
+    "preferences_title": "Präferenzen",
+    "interface_language": "Oberflächensprache",
+    "select_language_placeholder": "Sprache auswählen",
+    "display_mode": "Anzeigemodus",
+    "select_theme_placeholder": "Thema auswählen",
+    "receive_newsletter": "Newsletter erhalten",
+    "data_management_title": "Datenverwaltung",
+    "export_data": "Meine Daten exportieren",
+    "delete_account": "Mein Konto löschen",
+    "deleting": "Löschen...",
+    "delete_account_info": "Das Löschen Ihres Kontos ist unwiderruflich und führt zum Verlust all Ihrer Daten.",
+    "logout": "Abmelden"
+  },
+  "download_app": {
+    "title": "Laden Sie unsere App herunter",
+    "subtitle": "Greifen Sie direkt von Ihrem Startbildschirm auf Deutsch Facile zu, auch offline!",
+    "why_install_title": "Warum die App installieren?",
+    "why_install_description": "Genießen Sie ein optimiertes Lernerlebnis mit exklusiven Funktionen.",
+    "benefit1": "Sofortiger Zugriff",
+    "benefit1_description": "Starten Sie die App mit einem einzigen Klick, ohne den Browser zu verwenden.",
+    "benefit2": "Offline-Lernen",
+    "benefit2_description": "Laden Sie Kurse herunter und lernen Sie überall, auch ohne Internetverbindung.",
+    "benefit3": "Verbesserte Leistung",
+    "benefit3_description": "Eine schnellere und flüssigere App für ein besseres Benutzererlebnis.",
+    "benefit4": "Personalisierte Benachrichtigungen",
+    "benefit4_description": "Erhalten Sie Erinnerungen und Updates, damit Sie nichts in Ihrem Fortschritt verpassen.",
+    "how_to_install_title": "Wie installiere ich die App?",
+    "android_title": "Auf Android",
+    "android_visual_alt": "Installationsanleitung für Android",
+    "android_step1": "Öffnen Sie die Website in Chrome.",
+    "android_step2": "Tippen Sie auf die Schaltfläche 'Zum Startbildschirm hinzufügen' oder das Installationssymbol in der Adressleiste.",
+    "android_note": "Die Schritte können je nach Android-Version und Browser leicht variieren.",
+    "ios_title": "Auf iOS (iPhone/iPad)",
+    "ios_visual_alt": "Installationsanleitung für iOS",
+    "ios_step1_full": "Öffnen Sie die Website in Safari und tippen Sie auf das Teilen-Symbol",
+    "ios_step2_full": "Scrollen Sie nach unten und wählen Sie 'Zum Home-Bildschirm hinzufügen'",
+    "ios_note_full": "Die PWA-Installation auf iOS wird nur über Safari unterstützt.",
+    "desktop_title": "Auf dem Desktop (Chrome/Edge)",
+    "desktop_visual_alt": "Installationsanleitung für den Desktop",
+    "desktop_step1": "Öffnen Sie die Website in Chrome oder Edge.",
+    "desktop_step2": "Klicken Sie auf das Installationssymbol (oft ein kleines Haus oder ein Bildschirm mit einem Pfeil) in der Adressleiste.",
+    "desktop_note": "Die PWA-Installation wird von den meisten Chromium-basierten Browsern unterstützt.",
+    "faq_title": "Häufig gestellte Fragen",
+    "faq_q1_title": "Ist die App kostenlos?",
+    "faq_q1_answer": "Ja, die Deutsch Facile App kann komplett kostenlos heruntergeladen und genutzt werden. Einige fortgeschrittene Inhalte erfordern möglicherweise eine Registrierung.",
+    "faq_q2_title": "Funktioniert die App offline?",
+    "faq_q2_answer": "Ja, nach der Installation können Sie bestimmte Kurse herunterladen, um offline darauf zuzugreifen, ideal zum Lernen unterwegs.",
+    "faq_q3_title": "Ist die App in den Stores verfügbar?",
+    "faq_q3_answer": "Nein, Deutsch Facile ist eine Progressive Web App (PWA). Sie wird direkt über Ihren Webbrowser installiert, ohne einen App Store. Dies gewährleistet sofortige Updates und Multi-Plattform-Kompatibilität."
+  },
+  "pwa": {
+    "install_button_ios": "App installieren (iOS)",
+    "install_button_generic": "App installieren",
+    "ios_instructions_title": "App auf iOS installieren",
+    "ios_instructions_description": "Um diese App auf Ihrem Startbildschirm zu installieren, folgen Sie diesen Schritten:",
+    "ios_step1": "Tippen Sie auf das Teilen-Symbol am unteren Bildschirmrand",
+    "ios_step2": "Wählen Sie 'Zum Home-Bildschirm hinzufügen'",
+    "ios_note": "Die PWA-Installation auf iOS wird nur über Safari unterstützt.",
+    "add_to_home_screen_icon_alt": "Zum Startbildschirm hinzufügen Symbol"
+  },
+  "toast": {
+    "login_success": "Anmeldung erfolgreich!",
+    "signup_success": "Registrierung erfolgreich! Bitte überprüfen Sie Ihre E-Mail, um Ihr Konto zu bestätigen.",
+    "logout_success": "Abmeldung erfolgreich.",
+    "reset_password_success": "Ein Link zur Passwortrücksetzung wurde an Ihre E-Mail gesendet.",
+    "resend_confirmation_success": "Eine neue Bestätigungs-E-Mail wurde gesendet.",
+    "google_signin_redirect": "Weiterleitung zu Google zur Anmeldung...",
+    "profile_updated_description": "Ihr Profil wurde erfolgreich aktualisiert.",
+    "password_updated_description": "Ihr Passwort wurde erfolgreich aktualisiert.",
+    "language_changed_description": "Sprache geändert zu {{lang}}.",
+    "theme_changed_description": "Thema geändert zu {{newTheme}}.",
+    "profile_upload_not_logged_in": "Sie müssen angemeldet sein, um ein Profilbild hochzuladen.",
+    "profile_upload_in_progress_description": "Profilbild wird hochgeladen...",
+    "profile_picture_updated_description": "Profilbild erfolgreich aktualisiert.",
+    "profile_upload_error_description": "Fehler beim Hochladen des Profilbildes.",
+    "newsletter_dev_description": "Die Newsletter-Abonnementfunktion befindet sich in der Entwicklung.",
+    "export_data_dev_description": "Die Datenexportfunktion befindet sich in der Entwicklung.",
+    "delete_account_dev_description": "Die Kontolöschung ist ein sensibler Vorgang und muss serverseitig behandelt werden. Diese Funktion befindet sich in der Entwicklung.",
+    "course_not_found_title": "Kurs nicht gefunden",
+    "course_not_found_description": "Der angeforderte Kurs konnte nicht gefunden werden. Weiterleitung zum Katalog.",
+    "course_started_title": "Kurs gestartet!",
+    "course_started_description": "Sie haben den Kurs gestartet: {{courseId}}.",
+    "lesson_completed_title": "Lektion abgeschlossen!",
+    "lesson_completed_description": "Herzlichen Glückwunsch, Sie haben die Lektion abgeschlossen: {{courseTitle}}.",
+    "lesson_marked_complete_title": "Lektion als abgeschlossen markiert!",
+    "lesson_marked_complete_description": "Die Lektion {{courseTitle}} wurde als abgeschlossen markiert.",
+    "download_login_required": "Bitte melden Sie sich an, um Videos herunterzuladen.",
+    "video_not_available": "Video nicht zum Download verfügbar.",
+    "video_download_in_progress": "Video-Download läuft...",
+    "video_download_success": "Video '{{courseTitle}}' erfolgreich heruntergeladen!",
+    "video_download_error": "Fehler beim Herunterladen des Videos: {{error}}",
+    "service_worker_not_available": "Service Worker ist für den Offline-Download nicht verfügbar.",
+    "test_not_found_title": "Test nicht gefunden",
+    "test_not_found_description": "Der angeforderte Test konnte nicht gefunden werden. Weiterleitung zur Testseite.",
+    "navigation_restricted_title": "Navigation eingeschränkt",
+    "navigation_restricted_description": "Sie können den Test nicht verlassen, bevor Sie ihn abgeschlossen haben.",
+    "answer_missing_title": "Antwort fehlt",
+    "answer_missing_description": "Bitte beantworten Sie die Frage, bevor Sie fortfahren.",
+    "error_title": "Fehler",
+    "save_results_error_not_logged_in": "Sie müssen angemeldet sein, um Ihre Ergebnisse zu speichern.",
+    "test_completed_title": "Test abgeschlossen!",
+    "test_completed_description": "Herzlichen Glückwunsch! Ihre Punktzahl beträgt {{score}}%.",
+    "save_error_title": "Fehler beim Speichern"
+  },
+  "validation": {
+    "email_invalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+    "password_min_length": "Das Passwort muss mindestens 6 Zeichen lang sein.",
+    "pseudo_min_length": "Der Benutzername muss mindestens 2 Zeichen lang sein."
+  },
+  "notfound": {
+    "title": "Seite nicht gefunden",
+    "return_home": "Zur Startseite zurückkehren"
+  },
+  "common": {
+    "level_A1": "A1 (Anfänger)",
+    "level_A2": "A2 (Grundkenntnisse)",
+    "level_B1": "B1 (Mittelstufe)",
+    "level_B2": "B2 (Obere Mittelstufe)",
+    "level_C1": "C1 (Fortgeschritten)",
+    "level_C2": "C2 (Expertenkenntnisse)",
+    "category_Grammaire": "Grammatik",
+    "category_Vocabulaire": "Wortschatz",
+    "category_Oral": "Sprechen",
+    "category_Compréhension": "Hör-/Leseverständnis",
+    "category_Écrit": "Schreiben",
+    "category_Général": "Allgemein",
+    "category_Littérature": "Literatur",
+    "loading": "Wird geladen..."
+  },
+  "language": {
+    "fr": "Französisch",
+    "en": "Englisch",
+    "de": "Deutsch"
+  },
+  "theme": {
+    "light": "Hell",
+    "dark": "Dunkel",
+    "system": "System"
+  },
+  "confirm": {
+    "delete_account": "Sind Sie sicher, dass Sie Ihr Konto löschen möchten? Diese Aktion ist unwiderruflich."
+  },
+  "global_search": {
+    "placeholder": "Suchen...",
+    "short_placeholder": "Suchen",
+    "input_placeholder": "Kurse, Tests, Seiten suchen...",
+    "results_heading": "Ergebnisse",
+    "searching": "Suchen...",
+    "no_results": "Keine Ergebnisse gefunden.",
+    "type_to_search": "Beginnen Sie mit der Eingabe, um zu suchen."
+  }
+}
